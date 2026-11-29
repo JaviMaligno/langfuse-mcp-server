@@ -1,5 +1,7 @@
 # Langfuse MCP Server (Extended)
 
+[![Langfuse Mcp Extended MCP server](https://mcprush.com/badge/langfuse-mcp-extended/card.svg)](https://mcprush.com/to/langfuse-mcp-extended?ref=badge)
+
 A comprehensive [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for [Langfuse](https://langfuse.com), providing AI assistants with full access to traces, observations, scores, datasets, and sessions.
 
 > **Prompt Management**: This server focuses on **observability data**. For prompt management, Langfuse provides a [built-in MCP server](https://langfuse.com/docs/prompt-management/features/mcp-server) ([GitHub](https://github.com/langfuse/mcp-server-langfuse)). We're working on integrating both - see [Contributing](#contributing).
